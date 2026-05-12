@@ -1,0 +1,27 @@
+part of 'app_pages.dart';
+
+abstract class Routes {
+  Routes._();
+
+  static const START = _Paths.START;
+  static const HOME = _Paths.HOME;
+  static const LOGIN = _Paths.LOGIN;
+  static const REGISTER = _Paths.REGISTER;
+  static const ALL_POST = _Paths.ALL_POST;
+  static const ADD_POST = _Paths.ADD_POST;
+  static const DETAIL_POST = _Paths.DETAIL_POST;
+  static const EDIT_POST = _Paths.EDIT_POST;
+}
+
+abstract class _Paths {
+  _Paths._();
+
+  static const START = '/start';
+  static const HOME = '/home';
+  static const LOGIN = '/login';
+  static const REGISTER = '/register';
+  static const ALL_POST = '/all_post';
+  static const ADD_POST = '/add_post';
+  static const DETAIL_POST = '/detail_post';
+  static const EDIT_POST = '/edit_post';
+}
